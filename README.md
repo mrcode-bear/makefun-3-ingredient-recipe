@@ -6,6 +6,8 @@
 
 A program that writes one 3-ingredient home recipe line (at most 160 characters) to /output/entry.txt.
 
+The trick with a three-ingredient recipe is spending the words on technique rather than shopping: stale bread is free, eggs are cheap, and parmesan does the heavy lifting, but browned butter and a crisp fry are what make the plate read as bistro food instead of leftovers. The entry prices that gap explicitly — £2 of ingredients, £20 of perceived brunch — and the program checks the line against the 160-character gate before writing it out.
+
 ## Run it
 
 ```sh
